@@ -2,6 +2,8 @@
 
 This directory contains a complete Docker setup for the Ultimate Guitar Archive Scraper, packaged as an Ubuntu 24.04 LTS container with all necessary dependencies.
 
+> **ℹ️ Note:** If you're having trouble with local Chrome/ChromeDriver setup, Docker is a great alternative! Everything is pre-configured. See [CHROME_SETUP.md](CHROME_SETUP.md) for details on local Chrome/ChromeDriver installation.
+
 ## Quick Start
 
 ### 1. Build the Container
