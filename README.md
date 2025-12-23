@@ -79,13 +79,15 @@ pip install -r requirements.txt
 For Chrome/Chromium and ChromeDriver installation on macOS, see the **[Chrome Setup Guide](CHROME_SETUP.md)** for step-by-step instructions.
 
 
-### Docker Container
+### Docker Container (Recommended for Windows/macOS)
 ```bash
 # Build with your user ID for proper file permissions
 docker build --build-arg USER_UID=$(id -u) -t riggi/ug-archive .
 # Or pull from Docker Hub, uses UID 1000 and I can't be bothered to apply any further effort
 docker pull riggi/ug-archive
 ```
+
+See [DOCKER.md](DOCKER.md) for detailed Docker setup and usage instructions.
 
 ## Examples
 

@@ -198,6 +198,8 @@ rm chromedriver-linux64.zip
 
 **Step 3: Install Dependencies**
 
+> **Note:** For Ubuntu 22.04 or older, replace `libasound2t64` with `libasound2` in the command below.
+
 ```bash
 sudo apt-get update && sudo apt-get install -y \
     fonts-liberation \
