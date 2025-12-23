@@ -35,12 +35,21 @@ Docker container for that use case.
 
 ## Environment Setup
 
+> **📘 New to Chrome/ChromeDriver setup?** See [CHROME_SETUP.md](CHROME_SETUP.md) for a comprehensive guide covering:
+> - Which browser to use (Chrome vs Chromium)
+> - Which ChromeDriver version you need
+> - Where to download them
+> - How to add ChromeDriver to your PATH (Windows, Linux, macOS)
+> - Troubleshooting common issues
+
 ### Virtual Environment
 
-#### Linux - Script
+#### Linux - Script (Recommended)
 ```bash
 ./setup-env.sh
 ```
+
+This script automatically installs Chrome for Testing, ChromeDriver, and all dependencies.
 
 #### Linux - Manual
 ```bash
@@ -48,27 +57,37 @@ python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 # Install Chrome/Chromium and ChromeDriver for your system, and all the prereqs listed in `setup-env.sh`
+# See CHROME_SETUP.md for detailed instructions
 ```
 
 #### Windows
-==I'm pretty sure these steps are right, good luck==
-You'll need to install [Chrome/Chromium + ChromeDriver](https://googlechromelabs.github.io/chrome-for-testing/#stable)
-and ensure they are in your PATH.
-Highly recommend the use of a venv, so still:
 ```powershell
 python3 -m venv venv
 .\venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
+For Chrome/Chromium and ChromeDriver installation on Windows, see the **[Chrome Setup Guide](CHROME_SETUP.md)** for step-by-step instructions.
 
-### Docker Container
+#### macOS
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+For Chrome/Chromium and ChromeDriver installation on macOS, see the **[Chrome Setup Guide](CHROME_SETUP.md)** for step-by-step instructions.
+
+
+### Docker Container (Recommended for Windows/macOS)
 ```bash
 # Build with your user ID for proper file permissions
 docker build --build-arg USER_UID=$(id -u) -t riggi/ug-archive .
 # Or pull from Docker Hub, uses UID 1000 and I can't be bothered to apply any further effort
 docker pull riggi/ug-archive
 ```
+
+See [DOCKER.md](DOCKER.md) for detailed Docker setup and usage instructions.
 
 ## Examples
 
